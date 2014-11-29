@@ -6,4 +6,6 @@ Remplacer la class FOS par Cac dans pugx_multi_user.registration_controller lign
 
 Remplacer la class FOS par Cac lignes 7 et 27 dans PUGX/MultiUserBundle/Controller/RegistrationManager.php
 
+Effectuer la tache apres chaque composer update
+
 
